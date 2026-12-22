@@ -183,6 +183,12 @@ export default function ProjectsSection() {
           >
             omergungor99@gmail.com
           </a>
+          <p className="text-[#D7E2EA]/40 text-xs mt-4">
+            Design by{' '}
+            <a href="https://www.pitonstudios.com/en" className="underline underline-offset-4 hover:text-[#D7E2EA] transition-colors">
+              Piton
+            </a>
+          </p>
         </footer>
       </div>
     </section>
